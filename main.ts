@@ -1,4 +1,4 @@
-// Solana 1H Three-Regime Efficiency-Gated Washout & Trend Rotation Bot (v16)
+// Solana 1H Three-Regime Efficiency-Gated Washout & Trend Rotation Bot (v2)
 // Strictly causal, deterministic multi-asset strategy for agent-fun/bars-replay/v1.
 
 import {
@@ -503,10 +503,10 @@ await runBars({
       }
     } else {
       if (
-        curBasket < basketEmaMed * 0.986 ||
-        bDd12 <= -0.048 ||
-        (bullBreadth <= 2 && bRet6 <= -0.018) ||
-        (bullBreadth <= 2 && curBasket < basketEmaMed && basketEmaFast < basketEmaMed && bRet16 <= -0.014)
+        curBasket < basketEmaMed * 0.982 ||
+        bDd12 <= -0.055 ||
+        (bullBreadth <= 2 && curBasket < basketEmaMed && bRet6 <= -0.022) ||
+        (bullBreadth <= 2 && curBasket < basketEmaMed && basketEmaFast < basketEmaMed && bRet16 <= -0.006)
       ) {
         bullMode = false;
       }
